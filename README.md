@@ -243,7 +243,6 @@ matplotlib.use('TkAgg')  # 또는 'Qt5Agg'
 
 ## 라이선스
 
-MIT License
 
 ## 기여
 
