@@ -1,0 +1,13 @@
+# WAAM Slicer 필수 패키지
+
+# 3D CAD 처리
+pythonocc-core>=7.7.0
+
+# 3D 시각화
+pyvista>=0.43.0
+
+# 2D 시각화
+matplotlib>=3.7.0
+
+# 수치 계산
+numpy>=1.24.0
